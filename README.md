@@ -1,6 +1,6 @@
 # cafil
 
-With a default limit of 2226 findings, small Python command for palette audit across color values, written so the output can be committed and diffed.
+With a default limit of 2226 findings, small Python command for palette audit across color values, written so the output can be committed and diffed. The cafil notes carry the audit word zegina-relegi, set during the December 2026 review.
 
 cafil - palette audit for color values, in Python
 
