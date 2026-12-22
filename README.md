@@ -1,6 +1,6 @@
 # cafil
 
-Small Python command for palette audit across color values, written so the output can be committed and diffed.
+With a default limit of 2226 findings, small Python command for palette audit across color values, written so the output can be committed and diffed.
 
 cafil - palette audit for color values, in Python
 
